@@ -24,7 +24,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: 📝 Draft pre-release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         id: release_drafter
         with:
           config-name: release-drafter-beta.yml
@@ -49,7 +49,7 @@ jobs:
           message: Bump version
 
       - name: 📝 Publish pre-release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter-beta.yml
           prerelease: true
